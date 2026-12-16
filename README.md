@@ -37,9 +37,14 @@ wohoos.github.io/
 
 可达鸭插画来自用户提供的 PTCG 卡牌图 `hk00009041.png`（繁体中文版 可達鴨 AR，Illus. Whisker，175/165 AR）。插画版权：©2023 Pokémon/Nintendo/Creatures/GAME FREAK，仅个人非商业使用，页脚已标注。
 
-## 发到 GitHub Pages（免费）
+## 已上线
 
-1. 在 GitHub 新建仓库 **`wohoos.github.io`**（公开）。
-2. 把本文件夹里的文件推上去。
-3. Settings → Pages → Deploy from a branch → `main` / `/(root)` → 保存。
-4. 等 1–2 分钟，访问 **https://wohoos.github.io**。
+- 网站：**https://wohoos.github.io**
+- 仓库：**https://github.com/wohoos/wohoos.github.io**（`main` 分支根目录，GitHub Pages 自动构建）
+- 本机 Git 已配好 SSH（`~/.ssh/config` 走 `ssh.github.com:443`，仓库已添加 SSH deploy key），改完文件后：
+  ```
+  git add -A
+  git commit -m "说明"
+  git push
+  ```
+  等 1–2 分钟自动生效。
